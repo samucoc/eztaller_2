@@ -172,11 +172,12 @@ footer { max-width: 760px; margin: 48px auto 0; color: var(--muted); font: 400 .
   main { padding: 28px 18px 64px; }
   .top { gap: 10px; padding-inline: 14px; }
   .search { width: auto; flex: 1; min-width: 0; }
-  .year { display: none; }
+  span.year { display: none; }
   .search kbd { display: none; }
   .brand b { display: none; }
   .doc td:nth-child(2) { white-space: normal; }
 }
+@media (max-width: 480px) { .brand { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   .sidebar { transition: none; }
   .doc mark.hit { animation: none; }
@@ -209,7 +210,7 @@ import { marked } from "https://cdn.jsdelivr.net/npm/marked@15/lib/marked.esm.js
 
 // Cada carpeta de año debe tener un "00 Índice.md" con tablas | # | [Video](archivo.md) | Descripción |.
 // Para agregar un año nuevo, crea su carpeta y súmalo aquí (el primero es el que se abre por defecto).
-const YEARS = ["2026-2027"];
+const YEARS = ["2026-2027", "2025-2026"];
 const INDEX_FILE = "00 Índice.md";
 
 const $ = id => document.getElementById(id);
